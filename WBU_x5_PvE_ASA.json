@@ -20,7 +20,7 @@
         "content": [
           {
             "title": "<RichColor Color=\"1,0,0,1\">Сервера</>",
-            "text": "<TextStyle.Green>Список серверов:</>\n\n➤ [RU] ARKLiberty TheIsland x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty ScorchedEarthReborn x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Aberration x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Extinction x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty LostColony x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Genesis x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Dragontopia x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Ragnarok x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Astraeos x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Valguero x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty TheCenter x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Bjarnheim (Skyrim) x5 [PvE][CrossPlay]\n\nБоссы Дезолатитан, Хапипалус и Сангвиверна призываются только через специальные терминалы, находящиеся на карте ScorchedEarth Reborn.\nОколо них стоят телепорты, телепортироваться можно через CS Omni-Tool.\n\n<RichColor Color=\"0,1,1,1\">Рестарты серверов в 4:00 и 18:00 по мск.</>\n\n"
+            "text": "<TextStyle.Green>Список серверов:</>\n\n➤ [RU] ARKLiberty TheIsland x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty ScorchedEarthReborn x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Aberration x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Extinction x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty LostColony x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Genesis x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Dragontopia x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Ragnarok x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Astraeos x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Atlantis x5 [PvE][CrossPlay] - весна 2027\n➤ [RU] ARKLiberty Valguero x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty TheCenter x5 [PvE][CrossPlay]\n➤ [RU] ARKLiberty Bjarnheim (Skyrim) x5 [PvE][CrossPlay]\n\nБоссы Дезолатитан, Хапипалус и Сангвиверна призываются только через специальные терминалы, находящиеся на карте ScorchedEarth Reborn.\nОколо них стоят телепорты, телепортироваться можно через CS Omni-Tool.\n\n<RichColor Color=\"0,1,1,1\">Рестарты серверов в 4:00 и 18:00 по мск.</>\n\n"
           },
           {
             "title": "<RichColor Color=\"1,0,0,1\">Настройки кластера</>",
@@ -42,7 +42,7 @@
     ],
     "links": [
       {
-        "text": "Магазин",
+        "text": "<TextStyle.Orange>Магазин</>",
         "url": "https://arkliberty-x5-asa.survivalshop.org"
       },
       {
@@ -58,15 +58,15 @@
         "url": "https://vk.com/arkliberty"
       },
       {
-        "text": "Моды",
+        "text": "<TextStyle.Green>Моды</>",
         "url": "https://docs.google.com/spreadsheets/d/1fI9s8uUQORF-07FxuwZlnX2R2sQuj-1irEZDrvLEVbU/edit?usp=sharing"
       },
       {
-        "text": "Правила",
+        "text": "<TextStyle.Red>Правила</>",
         "url": "https://docs.google.com/spreadsheets/d/1AQ91TLYR9zkQzK_nbiOaxUsYQM7TIF9Gpi9pCLK2C34/edit?usp=sharing"
       },
       {
-        "text": "Торговый регламент",
+        "text": "<TextStyle.Blue>Торговый регламент</>",
         "url": "https://docs.google.com/spreadsheets/d/14Jc6fitVNleyINowSBoF1Ct2rf32PAv0URenN2tycAo/edit?usp=sharing"
       }
     ],
